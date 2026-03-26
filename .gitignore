@@ -1,0 +1,7 @@
+#ESTO ES PARA LA INFO QUE NO DEBE SER VISTA PUBLICAMENTE
+
+.venv/
+__pycache__/
+*.pyc
+.env
+.vscode
